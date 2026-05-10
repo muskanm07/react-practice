@@ -1,16 +1,77 @@
-# React + Vite
+# React Props & Component Flow Practice 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a React practice project built to strengthen understanding of:
 
-Currently, two official plugins are available:
+* Components
+* Props
+* useState
+* Conditional Rendering
+* Parent → Child Data Flow
+* State Updates & Rerendering
+* Array Rendering using `map()`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📚 Concepts Practiced
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ✅ Props
 
-## Expanding the ESLint configuration
+Passed data from parent components to child components.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### ✅ useState
+
+Managed dynamic UI updates using React state.
+
+### ✅ Conditional Rendering
+
+Built login/logout and toggle mode UI using ternary operators.
+
+### ✅ Array Rendering
+
+Rendered arrays dynamically using `map()`.
+
+### ✅ Component Flow
+
+Understood how:
+
+* Parent stores state
+* Props pass data
+* Child receives props
+* State updates trigger rerenders
+
+---
+
+## 🛠️ Features
+
+* Login / Logout UI
+* Dark & Light Mode Toggle
+* Counter Practice
+* Array Props Rendering
+* Multiple Props Practice
+
+---
+
+## ⚛️ Tech Stack
+
+* React.js
+* JavaScript
+* Vite
+* CSS
+
+---
+
+## 🎯 Purpose of This Project
+
+This project was created to deeply understand React fundamentals through hands-on practice instead of only watching tutorials.
+
+---
+
+## 🚀 Learning Outcome
+
+Through this project, I improved my understanding of:
+
+* React component architecture
+* State flow
+* Props flow
+* UI rerendering
+* React thinking & logic building
