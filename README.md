@@ -1,4 +1,4 @@
-# React Props & Component Flow Practice 🚀
+# React Props & Component Flow Practice 
 
 This project is a React practice project built to strengthen understanding of:
 
@@ -12,7 +12,7 @@ This project is a React practice project built to strengthen understanding of:
 
 ---
 
-## 📚 Concepts Practiced
+##  Concepts Practiced
 
 ### ✅ Props
 
@@ -41,7 +41,7 @@ Understood how:
 
 ---
 
-## 🛠️ Features
+##  Features
 
 * Login / Logout UI
 * Dark & Light Mode Toggle
@@ -60,13 +60,13 @@ Understood how:
 
 ---
 
-## 🎯 Purpose of This Project
+##  Purpose of This Project
 
 This project was created to deeply understand React fundamentals through hands-on practice instead of only watching tutorials.
 
 ---
 
-## 🚀 Learning Outcome
+##  Learning Outcome
 
 Through this project, I improved my understanding of:
 
